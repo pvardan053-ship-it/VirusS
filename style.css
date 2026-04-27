@@ -1,0 +1,40 @@
+body {
+    background: black;
+    color: #ff0000;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 100px;
+}
+
+#screen {
+    border: 2px solid red;
+    display: inline-block;
+    padding: 30px;
+    width: 500px;
+    box-shadow: 0 0 30px red;
+}
+
+h1 {
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#log {
+    margin-top: 20px;
+    text-align: left;
+    color: #00ff00;
+    height: 200px;
+    overflow: hidden;
+}
